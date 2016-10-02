@@ -4,9 +4,10 @@
 * RPi 3
 * Raspian Jesse
 * USB Microphone
-* Source Code
+* Pierworks Source Code
 
 ## Required Packages
+`sudo apt-get install` these packages
 * python3
 * portaudio19-dev
 * pulseaudio 
